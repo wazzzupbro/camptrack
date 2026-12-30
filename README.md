@@ -1,86 +1,40 @@
 # 🏕️ CAMPTRACK
-### Sistem Informasi Penyewaan Perlengkapan Camping Berbasis Web
+### Sistem Informasi Penyewaan Perlengkapan Camping
 
-**CAMPTRACK** adalah aplikasi berbasis website yang dikembangkan untuk membantu pengelolaan penyewaan perlengkapan camping secara lebih praktis dan terorganisir. Aplikasi ini menyediakan fitur katalog perlengkapan, pencatatan transaksi penyewaan, riwayat penyewaan, serta pengelolaan data melalui halaman admin.
+CAMPTRACK merupakan aplikasi berbasis website yang dibuat untuk membantu proses penyewaan dan pengelolaan perlengkapan camping. Aplikasi ini menyediakan katalog perlengkapan, formulir penyewaan, riwayat transaksi, serta fitur pengelolaan data oleh admin.
 
----
+## Tentang CAMPTRACK
 
-## 📌 Tentang Project
+CAMPTRACK dirancang untuk mempermudah pencatatan penyewaan perlengkapan camping agar informasi perlengkapan, stok, dan transaksi dapat dikelola secara lebih terstruktur.
 
-CAMPTRACK dikembangkan sebagai project **Tugas Akhir Mandiri** dengan tema penyewaan perlengkapan camping.
+## Fitur Website
 
-Aplikasi ini dirancang untuk mempermudah proses pendataan perlengkapan, pemantauan stok, pencatatan penyewaan, dan pengelolaan transaksi dalam satu sistem.
+1. **Katalog Perlengkapan** – Menampilkan daftar perlengkapan camping beserta informasi harga dan stok.
+2. **Form Penyewaan** – Memfasilitasi pengisian data penyewa, tanggal penyewaan, dan jumlah perlengkapan.
+3. **Perhitungan Biaya** – Menghitung total biaya penyewaan berdasarkan harga, jumlah, dan lama penyewaan.
+4. **Riwayat Penyewaan** – Menampilkan informasi transaksi dan status penyewaan.
+5. **Pengelolaan Penyewaan** – Membantu admin melihat dan memperbarui status penyewaan.
+6. **Manajemen Perlengkapan** – Menyediakan fitur tambah, edit, dan hapus data perlengkapan.
 
-## ✨ Fitur Utama
+## Teknologi yang Digunakan
 
-### 1. Katalog Perlengkapan
-- Menampilkan daftar perlengkapan camping.
-- Menampilkan informasi harga dan ketersediaan stok.
-- Memudahkan pengguna memilih perlengkapan yang ingin disewa.
+- Laravel
+- PHP
+- HTML
+- CSS
+- Blade Template
+- SQLite
 
-### 2. Formulir Penyewaan
-- Mengisi identitas penyewa.
-- Memilih tanggal mulai dan selesai penyewaan.
-- Menentukan jumlah perlengkapan.
-- Menghitung total biaya penyewaan secara otomatis.
-
-### 3. Riwayat Penyewaan
-- Menampilkan data penyewaan.
-- Menampilkan detail transaksi dan total biaya.
-- Menampilkan status penyewaan.
-
-### 4. Dashboard Pengelolaan Admin
-- Melihat data penyewaan yang masuk.
-- Memperbarui status penyewaan.
-- Mengelola data perlengkapan.
-
-### 5. Manajemen Perlengkapan
-- Menambahkan data perlengkapan.
-- Mengedit informasi perlengkapan.
-- Menghapus data perlengkapan.
-- Mengelola informasi harga dan stok.
-
-## 🛠️ Teknologi yang Digunakan
-
-- **Framework:** Laravel
-- **Bahasa Pemrograman:** PHP
-- **Frontend:** HTML, CSS, Blade Template
-- **Database:** SQLite
-- **Tools:** Visual Studio Code
-
-## 🔄 Alur Kerja Aplikasi
-
-1. Pengguna membuka halaman utama CAMPTRACK.
-2. Pengguna melihat katalog perlengkapan camping.
-3. Pengguna memilih perlengkapan yang ingin disewa.
-4. Pengguna mengisi formulir penyewaan.
-5. Sistem menyimpan data penyewaan dan menghitung total biaya.
-6. Admin mengelola data perlengkapan serta memantau dan memperbarui status penyewaan.
-
-## 🎥 Video Demonstrasi
-
-Video demonstrasi aplikasi CAMPTRACK dapat diakses melalui tautan berikut:
-
-**[TAMBAHKAN LINK VIDEO DEMONSTRASI DI SINI]**
-
-Video menampilkan penjelasan halaman utama, katalog perlengkapan, proses penyewaan, riwayat penyewaan, serta fitur pengelolaan admin.
-
----
-
-## 📂 Informasi Project
+## Informasi Project
 
 | Keterangan | Detail |
 |---|---|
 | Nama Aplikasi | CAMPTRACK |
 | Jenis Project | Tugas Akhir Mandiri |
-| Kategori | Website Penyewaan |
+| Kategori | Website Penyewaan Perlengkapan Camping |
 | Framework | Laravel |
 | Platform | Web Application |
 
 ---
 
-<<<<<<< HEAD
-*Dikembangkan sebagai project Tugas Akhir Mandiri.*
-=======
-*Dikembangkan sebagai project Tugas Akhir Mandiri.*
-
+**CAMPTRACK — Sistem Informasi Penyewaan Perlengkapan Camping**
