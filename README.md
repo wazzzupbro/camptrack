@@ -79,4 +79,8 @@ Video menampilkan penjelasan halaman utama, katalog perlengkapan, proses penyewa
 
 ---
 
+<<<<<<< HEAD
 *Dikembangkan sebagai project Tugas Akhir Mandiri.*
+=======
+*Dikembangkan sebagai project Tugas Akhir Mandiri.*
+
